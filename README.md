@@ -4,4 +4,5 @@ Other operations were made with JSON file
 
 # I tested using bruno
 
-Bruno queries file is uplaoded
+Bruno queries file are uploaded
+
